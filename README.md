@@ -57,3 +57,20 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+## Laravel Docker Setup
+
+### Requirements
+- Docker
+- Docker Compose
+
+### Setup
+in bash : 
+    git clone https://github.com/username/repo.git
+    cd repo
+    cp .env.example .env
+    docker-compose up -d --build
+    docker-compose exec app composer install
+    docker-compose exec app php artisan key:generate
+    docker-compose exec app php artisan migrate
