@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'failed' => 'بيانات الدخول غير صحيحة.',
+    'password' => 'كلمة المرور غير صحيحة.',
+    'throttle' => 'محاولات دخول كثيرة. حاول مرة أخرى بعد :seconds ثانية.',
+    'register_title' => 'إنشاء حساب جديد',
+    'google_signup' => 'التسجيل باستخدام جوجل',
+    'or' => 'أو',
+    'username' => 'اسم المستخدم',
+    'email' => 'البريد الإلكتروني',
+    'password_label' => 'كلمة المرور',
+    'confirm_password' => 'تأكيد كلمة المرور',
+    'register_btn' => 'تسجيل',
+    'already_have_account' => 'لديك حساب بالفعل؟',
+    'login_link' => 'تسجيل الدخول',
+    'login_title' => 'تسجيل الدخول إلى حسابك',
+    'remember_me' => 'تذكرني',
+    'forgot_password' => 'نسيت كلمة المرور؟',
+    'login_btn' => 'دخول',
+    'logout' => 'تسجيل الخروج',
+    'no_account' => 'ليس لديك حساب؟',
+    'register_link' => 'إنشاء حساب جديد',
+    'loading' => 'جاري التحميل...',
+    'alert_success' => 'تمت العملية بنجاح!',
+    'alert_error' => 'عذراً، حدث خطأ ما.',
+    'validation_error' => 'يرجى التأكد من صحة البيانات المدخلة.',
+];
